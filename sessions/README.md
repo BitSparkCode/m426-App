@@ -1,8 +1,14 @@
 # Lernsessions Übersicht
 
-Dieses Verzeichnis enthält alle 10 Lernsessions zum Thema agile Softwareentwicklung.
+Dieses Verzeichnis enthält alle 11 Lernsessions zum Thema agile Softwareentwicklung.
 
 ## 📚 Sessions
+
+### [Session 0: Setup & Vorbereitung](./00-setup/)
+- Git installieren und konfigurieren
+- Node.js und npm installieren
+- TypeScript global installieren
+- Entwicklungsumgebung einrichten
 
 ### [Session 1: Einstieg in die agile Softwareentwicklung](./01-einstieg/)
 - Agile Manifesto und Software Craftsmanship

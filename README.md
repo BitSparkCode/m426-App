@@ -4,8 +4,9 @@ Dieses Repository enthält strukturiertes Lernmaterial zum Thema agile Softwaree
 
 ## 📚 Inhalt
 
-Das Repository ist in 11 Lernsessions unterteilt:
+Das Repository ist in 12 Lernsessions unterteilt:
 
+0. **Setup & Vorbereitung** - Installation und Konfiguration aller Tools
 1. **Einstieg in die agile Softwareentwicklung** - Grundlagen und Manifeste
 2. **Git Grundlagen** - Versionskontrolle verstehen und anwenden
 3. **Git in der Praxis** - Branching, Merging und Workflows

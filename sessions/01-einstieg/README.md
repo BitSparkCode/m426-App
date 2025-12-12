@@ -105,6 +105,10 @@ Beantworten Sie für sich:
 
 ## 📚 Ressourcen
 
+### Vertiefung
+- [Essay: Cargo Cult](cargo-cult.md) - Vertiefende Betrachtung mit Reflexionsfragen
+
+### Externe Links
 - [Agile Manifesto](https://agilemanifesto.org/)
 - [Software Craftsmanship Manifesto](http://manifesto.softwarecraftsmanship.org/)
 - [Cargo Cult Programming (Wikipedia)](https://en.wikipedia.org/wiki/Cargo_cult_programming)

@@ -611,6 +611,10 @@ stringQueue.enqueue("hello");
 stringQueue.enqueue("world");
 ```
 
+## 🔨 Praktische Übung
+
+- [Hello, TypeScript!](hello-typescript.md) - Vollständiges Setup-Tutorial mit Projekt, Testing und Debugging
+
 ## 📚 Ressourcen
 
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
