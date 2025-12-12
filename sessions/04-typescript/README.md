@@ -28,7 +28,7 @@ TypeScript ist eine von Microsoft entwickelte Programmiersprache, die auf JavaSc
 - Bessere Code-Dokumentation durch Typen
 - Sicheres Refactoring
 - Verbesserte Entwicklererfahrung
-- Skalierbarkeit für große Projekte
+- Skalierbarkeit für grosse Projekte
 
 ### Setup
 
@@ -77,7 +77,7 @@ tsc --init
 # Einzelne Datei
 tsc app.ts
 
-# Alle Dateien gemäß tsconfig.json
+# Alle Dateien gemäss tsconfig.json
 tsc
 
 # Watch-Modus

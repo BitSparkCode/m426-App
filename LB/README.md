@@ -157,7 +157,7 @@ Die schriftliche Prüfung umfasst folgende Themenbereiche:
 
 **Gewichtung:** 60% der Modulnote  
 **Dauer:** Gesamtdauer des Moduls  
-**Team-Größe:** Mindestens 5 Personen  
+**Team-Grösse:** Mindestens 5 Personen  
 **Sprints:** Mindestens 2 Sprints
 
 ## 🎯 Zu überprüfende Handlungsziele

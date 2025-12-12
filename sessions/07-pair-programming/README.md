@@ -55,7 +55,7 @@ Nach dieser Session können Sie:
 
 ### Rollenwechsel
 
-**Regelmäßig wechseln:**
+**Regelmässig wechseln:**
 - Alle 15-30 Minuten
 - Nach Abschluss einer Aufgabe
 - Bei Ermüdung
@@ -73,7 +73,7 @@ Nach dieser Session können Sie:
 **Beschreibung:**
 - Klare Rollentrennung
 - Driver schreibt, Navigator reviewt
-- Regelmäßiger Wechsel
+- Regelmässiger Wechsel
 
 **Gut für:**
 - Anfänger und Experte
@@ -189,7 +189,7 @@ Navigator: "Jetzt eine Methode validate, die prüft ob email ein @ enthält."
 **Problem:** Pair Programming ist intensiv und ermüdend.
 
 **Lösung:**
-- Regelmäßige Pausen (Pomodoro: 25 min Arbeit, 5 min Pause)
+- Regelmässige Pausen (Pomodoro: 25 min Arbeit, 5 min Pause)
 - Nicht den ganzen Tag pairen
 - Wechsel zwischen Pair und Solo-Arbeit
 
@@ -203,7 +203,7 @@ Navigator: "Jetzt eine Methode validate, die prüft ob email ein @ enthält."
 - Pairing-Vereinbarungen treffen
 
 #### 3. Ungleiche Erfahrung
-**Problem:** Großer Skill-Gap zwischen Partnern.
+**Problem:** Grosser Skill-Gap zwischen Partnern.
 
 **Lösung:**
 - Strong-Style Pairing verwenden
@@ -218,7 +218,7 @@ Navigator: "Jetzt eine Methode validate, die prüft ob email ein @ enthält."
 - Screen-Sharing Tools (VS Code Live Share, Tuple, Pop)
 - Gute Audio-Qualität
 - Klare Kommunikation
-- Regelmäßige Video-Checks
+- Regelmässige Video-Checks
 
 ### Best Practices
 
@@ -335,7 +335,7 @@ code --install-extension ms-vsliveshare.vsliveshare
 2. **Video an**: Hilft bei Kommunikation
 3. **Screen-Sharing**: Beide sollten Bildschirm sehen können
 4. **Klare Kommunikation**: Noch wichtiger als vor Ort
-5. **Regelmäßige Checks**: "Siehst du meinen Bildschirm?"
+5. **Regelmässige Checks**: "Siehst du meinen Bildschirm?"
 
 ### Wann Pair Programming?
 
@@ -372,7 +372,7 @@ Beide aktiv beteiligen. Navigator reviewt und denkt mit.
 Eine Person übernimmt komplett, die andere wird passiv.
 
 ✅ Lösung:
-Regelmäßige Rollenwechsel. Strong-Style Pairing.
+Regelmässige Rollenwechsel. Strong-Style Pairing.
 ```
 
 #### 3. Keine Pausen
@@ -381,7 +381,7 @@ Regelmäßige Rollenwechsel. Strong-Style Pairing.
 Stundenlang ohne Pause pairen führt zu Erschöpfung.
 
 ✅ Lösung:
-Pomodoro-Technik. Regelmäßige Pausen.
+Pomodoro-Technik. Regelmässige Pausen.
 ```
 
 #### 4. Kein Ziel

@@ -45,7 +45,7 @@ Nach dieser Session können Sie:
 
 **Dauer:** Mindestens 2 Sprints (Gesamtdauer des Moduls)
 
-**Team-Größe:** Mindestens 5 Personen
+**Team-Grösse:** Mindestens 5 Personen
 
 **Deliverables:**
 1. Product Backlog mit User Stories
@@ -922,7 +922,7 @@ Database (PostgreSQL/MongoDB)
    - Action: Lighthouse-Checks in CI/CD integrieren
 
 ### 🔴 Stop (Was sollten wir aufhören?)
-1. **Zu große Pull Requests**
+1. **Zu grosse Pull Requests**
    - Problem: Schwer zu reviewen, verzögert Merge
    - Action: PRs max. 300 Zeilen, sonst aufteilen
 
@@ -1111,7 +1111,7 @@ Database (PostgreSQL/MongoDB)
 - Performance-Monitoring
 
 **Stop:**
-- Zu große Pull Requests
+- Zu grosse Pull Requests
 - Meetings ohne Agenda
 - Direktes Pushen auf develop
 
@@ -1441,7 +1441,7 @@ Das Projekt wurde erfolgreich abgeschlossen. Alle Haupt-Features wurden implemen
 
 ### 10.2 Scrum-Erfahrung
 
-Die Anwendung von Scrum war erfolgreich und hat dem Team geholfen, strukturiert und effizient zu arbeiten. Die regelmäßigen Meetings (Daily Standups, Reviews, Retrospektiven) waren wertvoll und führten zu kontinuierlicher Verbesserung.
+Die Anwendung von Scrum war erfolgreich und hat dem Team geholfen, strukturiert und effizient zu arbeiten. Die regelmässigen Meetings (Daily Standups, Reviews, Retrospektiven) waren wertvoll und führten zu kontinuierlicher Verbesserung.
 
 **Wichtigste Erkenntnisse:**
 1. Scrum fördert Transparenz und Kommunikation
@@ -1523,7 +1523,7 @@ Die Anwendung von Scrum war erfolgreich und hat dem Team geholfen, strukturiert 
 
 ### Prozess (40%)
 - [ ] Vollständige Sprint-Dokumentation
-- [ ] Regelmäßige Daily Standups
+- [ ] Regelmässige Daily Standups
 - [ ] Sprint Reviews durchgeführt
 - [ ] Retrospektiven mit Action Items
 - [ ] GitHub-Historie zeigt kollaborative Arbeit

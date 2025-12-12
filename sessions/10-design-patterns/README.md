@@ -862,7 +862,7 @@ class PlainText implements Text {
 
 ## ✅ Checkpoint
 
-Bevor Sie das Lernmaterial abschließen, stellen Sie sicher, dass Sie:
+Bevor Sie das Lernmaterial abschliessen, stellen Sie sicher, dass Sie:
 - [ ] Verstehen, was Design Patterns sind und warum sie nützlich sind
 - [ ] Mindestens 3 Creational Patterns kennen und anwenden können
 - [ ] Mindestens 3 Structural Patterns verstehen

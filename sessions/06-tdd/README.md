@@ -277,7 +277,7 @@ function max(a: number, b: number): number {
 #### 1. Baby Steps
 Kleine, inkrementelle Schritte:
 ```typescript
-// ❌ Zu groß
+// ❌ Zu gross
 it('should handle complete user registration flow', () => { ... });
 
 // ✅ Klein und fokussiert
@@ -339,7 +339,7 @@ it('should process data', () => {
 
 ### Häufige TDD-Fehler
 
-#### 1. Zu große Schritte
+#### 1. Zu grosse Schritte
 ```typescript
 // ❌ Zu viel auf einmal
 it('should handle complete checkout process', () => {

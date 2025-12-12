@@ -242,7 +242,7 @@ Priorität: [High, Medium, Low]
 |--------|-------------------|--------|------------|
 | Team-Mitglied fällt aus | Mittel | Hoch | Pair Programming, Wissenstransfer, Dokumentation |
 | Technologie-Problem | Niedrig | Mittel | Spike-Solutions, Alternativen recherchieren |
-| Scope zu groß | Mittel | Hoch | Priorisierung, MVP-Fokus, Nice-to-Haves streichen |
+| Scope zu gross | Mittel | Hoch | Priorisierung, MVP-Fokus, Nice-to-Haves streichen |
 | Merge-Konflikte | Hoch | Niedrig | Kleine PRs, häufige Syncs, klare Verantwortlichkeiten |
 | Deployment-Probleme | Niedrig | Mittel | Früh deployen, CI/CD testen |
 

@@ -17,29 +17,29 @@ Der Begriff "agil" in der Softwareentwicklung stammt aus dem **Agile Manifesto**
 
 ### Das Agile Manifesto
 
-**Wir erschließen bessere Wege, Software zu entwickeln, indem wir es selbst tun und anderen dabei helfen. Durch diese Tätigkeit haben wir diese Werte zu schätzen gelernt:**
+**Wir erschliessen bessere Wege, Software zu entwickeln, indem wir es selbst tun und anderen dabei helfen. Durch diese Tätigkeit haben wir diese Werte zu schätzen gelernt:**
 
 - **Individuen und Interaktionen** mehr als Prozesse und Werkzeuge
 - **Funktionierende Software** mehr als umfassende Dokumentation
 - **Zusammenarbeit mit dem Kunden** mehr als Vertragsverhandlung
 - **Reagieren auf Veränderung** mehr als das Befolgen eines Plans
 
-Das heißt, obwohl wir die Werte auf der rechten Seite wichtig finden, schätzen wir die Werte auf der linken Seite höher ein.
+Das heisst, obwohl wir die Werte auf der rechten Seite wichtig finden, schätzen wir die Werte auf der linken Seite höher ein.
 
 ### Die 12 Prinzipien
 
 1. Unsere höchste Priorität ist es, den Kunden durch frühe und kontinuierliche Auslieferung wertvoller Software zufrieden zu stellen.
-2. Heiße Anforderungsänderungen selbst spät in der Entwicklung willkommen.
-3. Liefere funktionierende Software regelmäßig innerhalb weniger Wochen oder Monate.
+2. Heisse Anforderungsänderungen selbst spät in der Entwicklung willkommen.
+3. Liefere funktionierende Software regelmässig innerhalb weniger Wochen oder Monate.
 4. Fachexperten und Entwickler müssen während des Projektes täglich zusammenarbeiten.
 5. Errichte Projekte rund um motivierte Individuen. Gib ihnen das Umfeld und die Unterstützung, die sie benötigen.
 6. Die effizienteste und effektivste Methode, Informationen zu übermitteln, ist im Gespräch von Angesicht zu Angesicht.
-7. Funktionierende Software ist das wichtigste Fortschrittsmaß.
+7. Funktionierende Software ist das wichtigste Fortschrittsmass.
 8. Agile Prozesse fördern nachhaltige Entwicklung.
 9. Ständiges Augenmerk auf technische Exzellenz und gutes Design fördert Agilität.
 10. Einfachheit – die Kunst, die Menge nicht getaner Arbeit zu maximieren – ist essenziell.
 11. Die besten Architekturen, Anforderungen und Entwürfe entstehen durch selbstorganisierte Teams.
-12. In regelmäßigen Abständen reflektiert das Team, wie es effektiver werden kann.
+12. In regelmässigen Abständen reflektiert das Team, wie es effektiver werden kann.
 
 ### Software Craftsmanship Manifesto
 
@@ -79,7 +79,7 @@ In der Softwareentwicklung bezeichnet "Cargo Cult" das blinde Übernehmen von Pr
 Agile Entwicklung bedeutet nicht, blind einem Framework zu folgen. Es bedeutet:
 - Verstehen, warum bestimmte Praktiken existieren
 - Praktiken an den eigenen Kontext anpassen
-- Regelmäßig reflektieren und anpassen (Retrospektiven!)
+- Regelmässig reflektieren und anpassen (Retrospektiven!)
 - Experimentieren und lernen
 - Den Fokus auf Wertschöpfung behalten
 

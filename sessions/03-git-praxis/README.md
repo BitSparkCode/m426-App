@@ -95,7 +95,7 @@ Code aus dem zu mergenden Branch
 3. Konflikt-Marker entfernen
 4. Datei speichern
 5. `git add <datei>` - Konflikt als gelöst markieren
-6. `git commit` - Merge abschließen
+6. `git commit` - Merge abschliessen
 
 **Beispiel:**
 ```javascript
@@ -286,7 +286,7 @@ git branch -d feature-user-profile
 
 1. `main` ist immer deploybar
 2. Erstelle Branch für neue Arbeit
-3. Committe regelmäßig
+3. Committe regelmässig
 4. Öffne Pull Request
 5. Code Review
 6. Merge nach main

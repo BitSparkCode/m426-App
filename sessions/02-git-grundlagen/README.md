@@ -62,7 +62,7 @@ Die Staging Area ist ein Zwischenschritt zwischen Working Directory und Reposito
 #### Branch
 Ein Branch ist ein Zeiger auf einen Commit:
 - Ermöglicht parallele Entwicklung
-- Der Standard-Branch heißt `main` (früher `master`)
+- Der Standard-Branch heisst `main` (früher `master`)
 - Branches sind extrem leichtgewichtig in Git
 
 ### Die drei Zustände in Git
@@ -217,7 +217,7 @@ WIP
 3. **Ein Commit = Eine Änderung**: Nicht mehrere unabhängige Änderungen mischen
 4. **Teste vor dem Commit**: Code sollte funktionieren
 5. **Verwende .gitignore**: Keine generierten Dateien oder Secrets committen
-6. **Synchronisiere regelmäßig**: Pull und Push oft
+6. **Synchronisiere regelmässig**: Pull und Push oft
 
 ## 🔨 Übungen
 

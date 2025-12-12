@@ -138,7 +138,7 @@ Ein Task ist "Done" wenn:
 - TypeScript für alle Code
 - ESLint-Regeln befolgen
 - Prettier für Formatierung
-- Keine `any` Types (außer begründet)
+- Keine `any` Types (ausser begründet)
 
 **Naming:**
 - `camelCase` für Variablen und Funktionen

@@ -4,7 +4,7 @@
 
 **Gewichtung:** 60% der Modulnote  
 **Dauer:** Gesamtdauer des Moduls  
-**Team-Größe:** Mindestens 5 Personen  
+**Team-Grösse:** Mindestens 5 Personen  
 **Sprints:** Mindestens 2 Sprints  
 **Methode:** Scrum
 
@@ -295,7 +295,7 @@ Nutzen Sie die Vorlage `projekt-proposal.md` um Ihr Projekt vorzuschlagen.
 ## 💡 Tipps für den Erfolg
 
 ### Team-Organisation
-- ✅ Regelmäßige Kommunikation (täglich!)
+- ✅ Regelmässige Kommunikation (täglich!)
 - ✅ Klare Verantwortlichkeiten
 - ✅ Gegenseitige Unterstützung
 - ✅ Konflikte früh ansprechen
@@ -322,7 +322,7 @@ Nutzen Sie die Vorlage `projekt-proposal.md` um Ihr Projekt vorzuschlagen.
 
 ## ❓ Häufige Fragen
 
-**Q: Wie groß sollte das Projekt sein?**  
+**Q: Wie gross sollte das Projekt sein?**  
 A: Umfang für 2 Sprints (ca. 4 Wochen). 15-20 User Stories sind ein guter Richtwert.
 
 **Q: Müssen wir alle User Stories implementieren?**  

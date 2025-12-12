@@ -70,7 +70,7 @@ function calculateTotal(numbers: number[]): number {
 
 #### 2. Kleine Schritte
 ```typescript
-// ❌ Zu große Änderung
+// ❌ Zu grosse Änderung
 function bigBangRefactor() {
     // Alles auf einmal ändern
     // 500 Zeilen umgeschrieben
@@ -603,7 +603,7 @@ function calculation(data: any): number {
 ```
 
 #### 2. Branch by Abstraction
-Große Änderungen hinter Abstraktion:
+Grosse Änderungen hinter Abstraktion:
 
 ```typescript
 // Abstraktion
@@ -714,4 +714,4 @@ Bevor Sie zur nächsten Session übergehen, stellen Sie sicher, dass Sie:
 - [ ] Häufige Refactoring-Techniken anwenden können
 - [ ] Mit Tests sicher refactoren können
 - [ ] Wissen, wann Refactoring sinnvoll ist
-- [ ] Mindestens eine größere Refactoring-Übung durchgeführt haben
+- [ ] Mindestens eine grössere Refactoring-Übung durchgeführt haben
