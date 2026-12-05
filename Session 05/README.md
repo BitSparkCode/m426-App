@@ -30,6 +30,7 @@ Sie können:
 **Drei Bereiche.** Arbeitsverzeichnis (Ihre Dateien), Staging Area (vorgemerkte Änderungen), lokales Repository (gespeicherte Commits). Dazu kommt das Remote Repository auf GitHub.
 
 | Befehl | Wirkung |
+|---|---|
 | `git init` / `git clone URL` | Repository anlegen oder kopieren |
 | `git status` | Zustand der Dateien anzeigen |
 | `git add datei` | Änderung in die Staging Area übernehmen |
