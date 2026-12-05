@@ -15,6 +15,8 @@ Fünf Sessions und die Leistungsbeurteilung (LBV), jede mit einem Arbeitsblatt. 
 
 Markdown-Vorlagen für das Projekt (Issues, Protokolle, Lerndokumentation): [Vorlagen](Vorlagen/README.md)
 
+Für die Developers: [TypeScript-Grundkurs](TypeScript/README.md), freiwillig.
+
 ## Leistungsbeurteilung
 
 | Element | Form | Gewicht |
