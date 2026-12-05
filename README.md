@@ -11,7 +11,7 @@ Sechs Sessions, jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in 
 | [Session 03](Session%2003/README.md) | DO 10.12.2026, 18:00–21:15 | SOL | Sprint-Durchführung und Daily Scrum | [Word](Session%2003/Session%2003%20Arbeitsblatt.docx) |
 | [Session 04](Session%2004/README.md) | DI 15.12.2026, 18:00–21:15 | Remote | GitHub Issues für das Projektmanagement | [Word](Session%2004/Session%2004%20Arbeitsblatt.docx) |
 | [Session 05](Session%2005/README.md) | DI 12.01.2027, 18:00–21:15<br>DO 14.01.2027, 18:00–21:15 | Remote<br>SOL | Versionsverwaltung mit Git und GitHub | [Word](Session%2005/Session%2005%20Arbeitsblatt.docx) |
-| [Session 06](Session%2006/README.md) | SA 16.01.2027, 08:30–16:15<br>DI 19.01.2027, 18:00–21:15<br>DO 21.01.2027, 18:00–21:15 | CsBe<br>Remote<br>SOL | Scrum-Projekt im Team | [Word](Session%2006/Session%2006%20Arbeitsblatt.docx) |
+| [Session 06](Session%2006/README.md) | Start DI 15.12.2026<br>SA 16.01.2027, 08:30–16:15<br>DI 19.01.2027, 18:00–21:15<br>DO 21.01.2027, 18:00–21:15 | Team<br>CsBe<br>Remote<br>SOL | Scrum-Projekt im Team | [Word](Session%2006/Session%2006%20Arbeitsblatt.docx) |
 
 ## Voraussetzungen
 

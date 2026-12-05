@@ -13,7 +13,7 @@ DI 15.12.2026, 18:00–21:15. Remote über MS Teams. Vier Lektionen.
 | 19:45–20:30 | Teile 7 bis 9: Scrum Board, Sprint Planning, Issue-Workflow (Aufgaben 6 bis 8) |
 | 20:30–21:15 | Teile 10 bis 12: Commit mit Issue-Referenz, Review, Retrospective (Aufgaben 9 bis 11) |
 
-Die Teile 13 bis 15 sind freiwillig. Aufgabe 9 lässt sich ohne lokales Git im Webeditor von GitHub lösen.
+Ab heute arbeiten Sie im Projektteam (3 bis 5 Personen) und legen das Repository für das [Scrum-Projekt](../Session%2006/README.md) an. Die Teile 13 bis 15 sind freiwillig. Aufgabe 9 lässt sich ohne lokales Git im Webeditor von GitHub lösen.
 
 ## Lernziele
 
