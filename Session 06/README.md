@@ -12,7 +12,7 @@ Anzahl, Dauer und Termine der Sprints plant das Team selbst. Halten Sie den Plan
 |---|---|---|
 | DI 15.12.2026 | Remote | Team bilden, Repository erstellen, Sprint 0 beginnen |
 | Ferien | Team | Sprints nach eigenem Plan |
-| DI 12.01.2027 und DO 14.01.2027 | Remote, SOL | Git aus Session 05 direkt im Team-Repository anwenden |
+| DI 12.01.2027 und DO 14.01.2027 | Remote, SOL | Branches und Pull Requests aus Session 05 im Team-Repository nutzen |
 | SA 16.01.2027, 08:30–16:15 | CsBe | Projektarbeit im Team, Zwischenstand mit der Lehrperson |
 | DI 19.01.2027 | Remote | Projektarbeit im Team |
 | DO 21.01.2027 | SOL | Release taggen, auf GitHub veröffentlichen, Arbeitsblatt abgeben |
