@@ -54,6 +54,7 @@ Sie können:
 
 - [Arbeitsblatt zum Ausfüllen (Word)](LBV%20Arbeitsblatt.docx)
 - [Bewertungskriterien](Bewertungskriterien.md), [Original (PDF)](LBV%20Bewertungskriterien.pdf)
+- [Vorlagen](../Vorlagen/README.md) für Issues, Pull Requests, Protokolle und Lerndokumentation
 
 ## Abgabe
 
