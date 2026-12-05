@@ -18,7 +18,7 @@ DO 14.01.2027, 18:00–21:15. SOL. Vier Lektionen.
 | | 19:45–20:30 | Teile 9 und 10: Best Practices und Teamarbeit (Aufgaben 8 und 9) |
 | | 20:30–21:15 | Teil 11: Troubleshooting (Aufgabe 10) |
 
-Teil 12 ist freiwillig. Lösen Sie das Arbeitsblatt in einem Übungs-Repository. Aufgabe 9 lösen Sie zu zweit mit einer Person aus Ihrem Projektteam.
+Teil 12 ist freiwillig. Lösen Sie das Arbeitsblatt in einem Übungs-Repository. Aufgabe 9 lösen Sie zu zweit mit einer Person aus Ihrem Projektteam. Laden Sie sie dafür unter Settings, Collaborators in Ihr Übungs-Repository ein.
 
 ## Lernziele
 
