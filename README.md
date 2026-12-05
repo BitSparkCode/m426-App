@@ -2,16 +2,26 @@
 
 BIS25A, Moritz Maier
 
-Sechs Sessions, jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in Word ausfüllen und werden in Teams abgegeben.
+Fünf Sessions und die Leistungsbeurteilung (LBV), jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in Word ausfüllen und werden in Teams abgegeben.
 
-| Session | Termin | Unterricht | Thema | Arbeitsblatt |
-|---|---|---|---|---|
-| [Session 01](Session%2001/README.md) | SA 05.12.2026, 13:00–16:15 | CsBe | Einführung in die agile Softwareentwicklung | [Word](Session%2001/Session%2001%20Arbeitsblatt.docx) |
-| [Session 02](Session%2002/README.md) | DI 08.12.2026, 18:00–21:15 | Remote | Product Backlog und Sprint Planning | [Word](Session%2002/Session%2002%20Arbeitsblatt.docx) |
-| [Session 03](Session%2003/README.md) | DO 10.12.2026, 18:00–21:15 | SOL | Sprint-Durchführung und Daily Scrum | [Word](Session%2003/Session%2003%20Arbeitsblatt.docx) |
-| [Session 04](Session%2004/README.md) | DI 15.12.2026, 18:00–21:15 | Remote | GitHub Issues für das Projektmanagement | [Word](Session%2004/Session%2004%20Arbeitsblatt.docx) |
-| [Session 05](Session%2005/README.md) | DI 12.01.2027, 18:00–21:15<br>DO 14.01.2027, 18:00–21:15 | Remote<br>SOL | Versionsverwaltung mit Git und GitHub | [Word](Session%2005/Session%2005%20Arbeitsblatt.docx) |
-| [Session 06](Session%2006/README.md) | Start DI 15.12.2026<br>SA 16.01.2027, 08:30–16:15<br>DI 19.01.2027, 18:00–21:15<br>DO 21.01.2027, 18:00–21:15 | Team<br>CsBe<br>Remote<br>SOL | Scrum-Projekt im Team | [Word](Session%2006/Session%2006%20Arbeitsblatt.docx) |
+| Session | Thema | Arbeitsblatt |
+|---|---|---|
+| [Session 01](Session%2001/README.md) | Einführung in die agile Softwareentwicklung | [Word](Session%2001/Session%2001%20Arbeitsblatt.docx) |
+| [Session 02](Session%2002/README.md) | Product Backlog und Sprint Planning | [Word](Session%2002/Session%2002%20Arbeitsblatt.docx) |
+| [Session 03](Session%2003/README.md) | Sprint-Durchführung und Daily Scrum | [Word](Session%2003/Session%2003%20Arbeitsblatt.docx) |
+| [Session 04](Session%2004/README.md) | GitHub Issues für das Projektmanagement | [Word](Session%2004/Session%2004%20Arbeitsblatt.docx) |
+| [Session 05](Session%2005/README.md) | Versionsverwaltung mit Git und GitHub | [Word](Session%2005/Session%2005%20Arbeitsblatt.docx) |
+| [LBV](LBV/README.md) | Scrum-Projekt im Team, Leistungsbeurteilung | [Word](LBV/LBV%20Arbeitsblatt.docx) |
+
+## Leistungsbeurteilung
+
+| Element | Form | Gewicht |
+|---|---|---|
+| 1 | Projektarbeit im Team (3 bis 5 Personen, zwei Sprints) | 55% |
+| 2 | Präsentation nach Sprint 1 und nach Sprint 2 | 20% |
+| 3 | Lerndokumentation, Einzelarbeit | 25% |
+
+Alle Kriterien mit Punkten: [Bewertungskriterien](LBV/Bewertungskriterien.md)
 
 ## Voraussetzungen
 

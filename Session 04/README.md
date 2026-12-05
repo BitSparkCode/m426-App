@@ -1,19 +1,15 @@
 # Session 04: GitHub Issues für das Projektmanagement
 
-DI 15.12.2026, 18:00–21:15. Remote über MS Teams. Vier Lektionen.
-
 [Zur Kursübersicht](../README.md)
 
 ## Ablauf
 
-| Zeit | Inhalt |
-|---|---|
-| 18:00–18:45 | Teile 1 bis 3: Repository anlegen und erstes Issue (Aufgaben 1 und 2) |
-| 18:45–19:30 | Teile 4 bis 6: Labels, Milestones, Product Backlog (Aufgaben 3 bis 5) |
-| 19:45–20:30 | Teile 7 bis 9: Scrum Board, Sprint Planning, Issue-Workflow (Aufgaben 6 bis 8) |
-| 20:30–21:15 | Teile 10 bis 12: Commit mit Issue-Referenz, Review, Retrospective (Aufgaben 9 bis 11) |
+- Teile 1 bis 3: Repository anlegen und erstes Issue (Aufgaben 1 und 2)
+- Teile 4 bis 6: Labels, Milestones, Product Backlog (Aufgaben 3 bis 5)
+- Teile 7 bis 9: Scrum Board, Sprint Planning, Issue-Workflow (Aufgaben 6 bis 8)
+- Teile 10 bis 12: Commit mit Issue-Referenz, Review, Retrospective (Aufgaben 9 bis 11)
 
-Bilden Sie zu Beginn Ihr Projektteam (3 bis 5 Personen). Lösen Sie das Arbeitsblatt in einem Übungs-Repository, das Repository für das [Scrum-Projekt](../Session%2006/README.md) legen Sie danach separat an. Die Teile 13 bis 15 sind freiwillig. Aufgabe 9 lässt sich ohne lokales Git im Webeditor von GitHub lösen.
+Bilden Sie zu Beginn Ihr Projektteam (3 bis 5 Personen). Lösen Sie das Arbeitsblatt in einem Übungs-Repository, das Repository für das [Scrum-Projekt](../LBV/README.md) legen Sie danach separat an. Die Teile 13 bis 15 sind freiwillig. Aufgabe 9 lässt sich ohne lokales Git im Webeditor von GitHub lösen.
 
 ## Lernziele
 

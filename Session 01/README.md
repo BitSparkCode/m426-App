@@ -1,17 +1,13 @@
 # Session 01: Einführung in die agile Softwareentwicklung
 
-SA 05.12.2026, 13:00–16:15. CsBe. Vier Lektionen.
-
 [Zur Kursübersicht](../README.md)
 
 ## Ablauf
 
-| Zeit | Inhalt |
-|---|---|
-| 13:00–13:45 | Teil 1: eigene Erfahrungen, Austausch in Gruppen |
-| 13:45–14:30 | Teil 2: Wasserfallmodell und Agiles Manifest |
-| 14:45–15:30 | Teil 3: Scrum-Grundlagen und Rollen |
-| 15:30–16:15 | Teil 4: Kostenvergleich und Reflexionsfragen |
+- Teil 1: eigene Erfahrungen, Austausch in Gruppen
+- Teil 2: Wasserfallmodell und Agiles Manifest
+- Teil 3: Scrum-Grundlagen und Rollen
+- Teil 4: Kostenvergleich und Reflexionsfragen
 
 ## Lernziele
 
