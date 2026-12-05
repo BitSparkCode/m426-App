@@ -1,6 +1,6 @@
 # Session 06: Scrum-Projekt im Team
 
-Projektstart DI 15.12.2026 in [Session 04](../Session%2004/README.md), Abgabe DO 21.01.2027.
+Projektstart in [Session 04](../Session%2004/README.md).
 
 [Zur Kursübersicht](../README.md)
 
@@ -8,14 +8,11 @@ Projektstart DI 15.12.2026 in [Session 04](../Session%2004/README.md), Abgabe DO
 
 Anzahl, Dauer und Termine der Sprints plant das Team selbst. Halten Sie den Plan im Project Board als Milestones fest.
 
-| Termin | Unterricht | Fixpunkt |
-|---|---|---|
-| DI 15.12.2026 | Remote | Team bilden, Repository erstellen, Sprint 0 beginnen |
-| Ferien | Team | Sprints nach eigenem Plan |
-| DI 12.01.2027 und DO 14.01.2027 | Remote, SOL | Branches und Pull Requests aus Session 05 im Team-Repository nutzen |
-| SA 16.01.2027, 08:30–16:15 | CsBe | Projektarbeit im Team, Zwischenstand mit der Lehrperson |
-| DI 19.01.2027 | Remote | Projektarbeit im Team |
-| DO 21.01.2027 | SOL | Release taggen, auf GitHub veröffentlichen, Arbeitsblatt abgeben |
+1. Team bilden, Repository erstellen, Sprint 0 beginnen
+2. Sprints nach eigenem Plan
+3. Branches und Pull Requests aus Session 05 im Team-Repository nutzen
+4. Zwischenstand mit der Lehrperson
+5. Release taggen, auf GitHub veröffentlichen, Arbeitsblatt abgeben
 
 Jede Arbeitssitzung im Team beginnt mit einem Daily Scrum.
 

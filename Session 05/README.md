@@ -1,22 +1,17 @@
 # Session 05: Versionsverwaltung mit Git und GitHub
 
-DI 12.01.2027, 18:00–21:15. Remote über MS Teams. Vier Lektionen.<br>
-DO 14.01.2027, 18:00–21:15. SOL. Vier Lektionen.
-
 [Zur Kursübersicht](../README.md)
 
 ## Ablauf
 
-| Termin | Zeit | Inhalt |
-|---|---|---|
-| DI 12.01. | 18:00–18:45 | Teile 1 und 2: warum Versionsverwaltung, Grundkonzepte (Aufgabe 1) |
-| | 18:45–19:30 | Teil 3: Grundbefehle (Aufgabe 2) |
-| | 19:45–20:30 | Teile 4 und 5: Remote Repository und Änderungen (Aufgaben 3 und 4) |
-| | 20:30–21:15 | Teil 6: Branches (Aufgabe 5) |
-| DO 14.01. | 18:00–18:45 | Teil 7: Merge-Konflikte (Aufgabe 6) |
-| | 18:45–19:30 | Teil 8: Pull Requests (Aufgabe 7) |
-| | 19:45–20:30 | Teile 9 und 10: Best Practices und Teamarbeit (Aufgaben 8 und 9) |
-| | 20:30–21:15 | Teil 11: Troubleshooting (Aufgabe 10) |
+- Teile 1 und 2: warum Versionsverwaltung, Grundkonzepte (Aufgabe 1)
+- Teil 3: Grundbefehle (Aufgabe 2)
+- Teile 4 und 5: Remote Repository und Änderungen (Aufgaben 3 und 4)
+- Teil 6: Branches (Aufgabe 5)
+- Teil 7: Merge-Konflikte (Aufgabe 6)
+- Teil 8: Pull Requests (Aufgabe 7)
+- Teile 9 und 10: Best Practices und Teamarbeit (Aufgaben 8 und 9)
+- Teil 11: Troubleshooting (Aufgabe 10)
 
 Teil 12 ist freiwillig. Lösen Sie das Arbeitsblatt in einem Übungs-Repository. Aufgabe 9 lösen Sie zu zweit mit einer Person aus Ihrem Projektteam. Laden Sie sie dafür unter Settings, Collaborators in Ihr Übungs-Repository ein.
 
@@ -35,7 +30,6 @@ Sie können:
 **Drei Bereiche.** Arbeitsverzeichnis (Ihre Dateien), Staging Area (vorgemerkte Änderungen), lokales Repository (gespeicherte Commits). Dazu kommt das Remote Repository auf GitHub.
 
 | Befehl | Wirkung |
-|---|---|
 | `git init` / `git clone URL` | Repository anlegen oder kopieren |
 | `git status` | Zustand der Dateien anzeigen |
 | `git add datei` | Änderung in die Staging Area übernehmen |
@@ -57,4 +51,4 @@ Sie können:
 
 ## Abgabe
 
-Ausgefülltes Arbeitsblatt mit Link zum Repository in Teams bis SA 16.01.2027, 08:30.
+Ausgefülltes Arbeitsblatt mit Link zum Repository in Teams.

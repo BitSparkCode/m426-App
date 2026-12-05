@@ -1,17 +1,13 @@
 # Session 03: Sprint-Durchführung und Daily Scrum
 
-DO 10.12.2026, 18:00–21:15. SOL. Vier Lektionen.
-
 [Zur Kursübersicht](../README.md)
 
 ## Ablauf
 
-| Zeit | Inhalt |
-|---|---|
-| 18:00–18:45 | Teile 1 und 2: Sprint und Daily Scrum (Aufgabe 1) |
-| 18:45–19:30 | Teile 3 und 4: Task Board und Burndown Chart (Aufgaben 2 und 3) |
-| 19:45–20:30 | Teile 5 und 6: Probleme im Sprint und Sprint Review (Aufgaben 4 und 5) |
-| 20:30–21:15 | Teile 7 und 8: Retrospective und Definition of Done (Aufgaben 6 und 7) |
+- Teile 1 und 2: Sprint und Daily Scrum (Aufgabe 1)
+- Teile 3 und 4: Task Board und Burndown Chart (Aufgaben 2 und 3)
+- Teile 5 und 6: Probleme im Sprint und Sprint Review (Aufgaben 4 und 5)
+- Teile 7 und 8: Retrospective und Definition of Done (Aufgaben 6 und 7)
 
 Das Daily Scrum in Aufgabe 1 simulieren Sie allein, indem Sie alle drei Personen ausfüllen.
 
@@ -45,4 +41,4 @@ Sie können:
 
 ## Abgabe
 
-Ausgefülltes Arbeitsblatt in Teams bis DI 15.12.2026, 18:00.
+Ausgefülltes Arbeitsblatt in Teams.

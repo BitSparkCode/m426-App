@@ -1,17 +1,13 @@
 # Session 02: Product Backlog und Sprint Planning
 
-DI 08.12.2026, 18:00–21:15. Remote über MS Teams. Vier Lektionen.
-
 [Zur Kursübersicht](../README.md)
 
 ## Ablauf
 
-| Zeit | Inhalt |
-|---|---|
-| 18:00–18:45 | Teil 1: Product Backlog, User Stories, Akzeptanzkriterien (Aufgabe 1) |
-| 18:45–19:30 | Teil 2: Priorisierung (Aufgabe 2) |
-| 19:45–20:30 | Teil 3: Sprint Planning und Planning Poker in Gruppenräumen (Aufgabe 3) |
-| 20:30–21:15 | Teile 4 und 5: Sprint Backlog und Sprint-Ziel (Aufgaben 4 und 5) |
+- Teil 1: Product Backlog, User Stories, Akzeptanzkriterien (Aufgabe 1)
+- Teil 2: Priorisierung (Aufgabe 2)
+- Teil 3: Sprint Planning und Planning Poker in Gruppenräumen (Aufgabe 3)
+- Teile 4 und 5: Sprint Backlog und Sprint-Ziel (Aufgaben 4 und 5)
 
 ## Lernziele
 
