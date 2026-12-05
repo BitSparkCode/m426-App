@@ -1,52 +1,26 @@
-# Agile Softwareentwicklung - Lernmaterial
+# Modul 426: Software mit agilen Methoden entwickeln
 
-Dieses Repository enthält strukturiertes Lernmaterial zum Thema agile Softwareentwicklung. Es umfasst 10 Lernsessions, die verschiedene Aspekte der agilen Entwicklung, von Versionskontrolle über Testing bis hin zu Design Patterns abdecken.
+BIS25A, Moritz Maier
 
-## 📚 Inhalt
+Sechs Sessions, jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in Word ausfüllen und werden in Teams abgegeben.
 
-Das Repository ist in 12 Lernsessions unterteilt:
+| Session | Termin | Unterricht | Thema | Arbeitsblatt |
+|---|---|---|---|---|
+| [Session 01](Session%2001/README.md) | SA 05.12.2026, 13:00–16:15 | CsBe | Einführung in die agile Softwareentwicklung | [Word](Session%2001/Session%2001%20Arbeitsblatt.docx) |
+| [Session 02](Session%2002/README.md) | DI 08.12.2026, 18:00–21:15 | Remote | Product Backlog und Sprint Planning | [Word](Session%2002/Session%2002%20Arbeitsblatt.docx) |
+| [Session 03](Session%2003/README.md) | DO 10.12.2026, 18:00–21:15 | SOL | Sprint-Durchführung und Daily Scrum | [Word](Session%2003/Session%2003%20Arbeitsblatt.docx) |
+| [Session 04](Session%2004/README.md) | DI 15.12.2026, 18:00–21:15 | Remote | GitHub Issues für das Projektmanagement | [Word](Session%2004/Session%2004%20Arbeitsblatt.docx) |
+| [Session 05](Session%2005/README.md) | DI 12.01.2027, 18:00–21:15<br>DO 14.01.2027, 18:00–21:15 | Remote<br>SOL | Versionsverwaltung mit Git und GitHub | [Word](Session%2005/Session%2005%20Arbeitsblatt.docx) |
+| [Session 06](Session%2006/README.md) | SA 16.01.2027, 08:30–16:15<br>DI 19.01.2027, 18:00–21:15<br>DO 21.01.2027, 18:00–21:15 | CsBe<br>Remote<br>SOL | Scrum-Projekt im Team | [Word](Session%2006/Session%2006%20Arbeitsblatt.docx) |
 
-0. **Setup & Vorbereitung** - Installation und Konfiguration aller Tools
-1. **Einstieg in die agile Softwareentwicklung** - Grundlagen und Manifeste
-2. **Git Grundlagen** - Versionskontrolle verstehen und anwenden
-3. **Git in der Praxis** - Branching, Merging und Workflows
-4. **TypeScript Grundlagen** - Einstieg in die typisierte Programmierung
-5. **Unit Testing** - Automatisiertes Testen mit Jest
-6. **Test-Driven Development (TDD)** - Test-First Ansatz
-7. **Pair Programming** - Kollaborative Entwicklung
-8. **Clean Code** - Prinzipien für wartbaren Code
-9. **Refactoring** - Code verbessern ohne Verhalten zu ändern
-10. **Design Patterns** - Bewährte Lösungsmuster
-11. **Scrum Gruppenprojekt** - Praktische Anwendung aller Konzepte (LB1)
+## Voraussetzungen
 
-## 🚀 Verwendung
+- GitHub-Konto ab Session 04
+- Git und ein Editor (zum Beispiel VS Code) ab Session 05
 
-Jede Session befindet sich in einem eigenen Ordner unter `sessions/` und enthält:
-- Eine README.md mit Lernzielen und Ablauf
-- Übungsmaterial und Code-Beispiele
-- Weiterführende Ressourcen
+## Quellen
 
-Arbeiten Sie die Sessions der Reihe nach durch oder springen Sie zu spezifischen Themen, die Sie interessieren.
-
-**Besonderes Highlight:** Session 11 ist ein vollständiges Scrum-Gruppenprojekt, bei dem Sie alle gelernten Konzepte in einem realen Team-Setting anwenden. Dies dient als Element 2 der Leistungsbeurteilung (60% der Modulnote).
-
-## 📊 Leistungsbeurteilung
-
-Das Modul 426 wird mit 2 Elementen bewertet:
-
-**Element 1: Schriftliche Einzelprüfung (40%)**
-- Dauer: 1 Lektion (45 Minuten)
-- Inhalt: Offene Fragen und Fallstudien zu agilen Projektmethoden
-- Alle Themen aus Sessions 1-10
-
-**Element 2: Gruppenprojekt (60%)**
-- Team: Mindestens 5 Personen
-- Dauer: Gesamtdauer des Moduls
-- Mindestens 2 Sprints mit allen Etappen der agilen Entwicklung
-- Siehe Session 11 und `LB/` Ordner für Details
-
-## 📋 Voraussetzungen
-
-- Git installiert
-- Node.js und npm (für TypeScript und Jest Übungen)
-- Ein Code-Editor (z.B. VS Code)
+- [Agiles Manifest](https://agilemanifesto.org/iso/de/manifesto.html)
+- [Scrum Guide 2020 (Deutsch)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-German.pdf)
+- [GitHub Docs: Issues und Projects](https://docs.github.com/de/issues)
+- [Pro Git (Deutsch)](https://git-scm.com/book/de/v2)
