@@ -2,7 +2,7 @@
 
 BIS25A, Moritz Maier
 
-Sechs Sessions, jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in Word ausfüllen und werden in Teams abgegeben.
+Fünf Sessions und die Leistungsbeurteilung (LBV), jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in Word ausfüllen und werden in Teams abgegeben.
 
 | Session | Thema | Arbeitsblatt |
 |---|---|---|
@@ -11,7 +11,7 @@ Sechs Sessions, jede mit einem Arbeitsblatt. Die Arbeitsblätter lassen sich in 
 | [Session 03](Session%2003/README.md) | Sprint-Durchführung und Daily Scrum | [Word](Session%2003/Session%2003%20Arbeitsblatt.docx) |
 | [Session 04](Session%2004/README.md) | GitHub Issues für das Projektmanagement | [Word](Session%2004/Session%2004%20Arbeitsblatt.docx) |
 | [Session 05](Session%2005/README.md) | Versionsverwaltung mit Git und GitHub | [Word](Session%2005/Session%2005%20Arbeitsblatt.docx) |
-| [Session 06](Session%2006/README.md) | Scrum-Projekt im Team | [Word](Session%2006/Session%2006%20Arbeitsblatt.docx) |
+| [LBV](LBV/README.md) | Scrum-Projekt im Team, Leistungsbeurteilung | [Word](LBV/LBV%20Arbeitsblatt.docx) |
 
 ## Voraussetzungen
 

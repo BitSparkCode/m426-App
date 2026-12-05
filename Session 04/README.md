@@ -9,7 +9,7 @@
 - Teile 7 bis 9: Scrum Board, Sprint Planning, Issue-Workflow (Aufgaben 6 bis 8)
 - Teile 10 bis 12: Commit mit Issue-Referenz, Review, Retrospective (Aufgaben 9 bis 11)
 
-Bilden Sie zu Beginn Ihr Projektteam (3 bis 5 Personen). Lösen Sie das Arbeitsblatt in einem Übungs-Repository, das Repository für das [Scrum-Projekt](../Session%2006/README.md) legen Sie danach separat an. Die Teile 13 bis 15 sind freiwillig. Aufgabe 9 lässt sich ohne lokales Git im Webeditor von GitHub lösen.
+Bilden Sie zu Beginn Ihr Projektteam (3 bis 5 Personen). Lösen Sie das Arbeitsblatt in einem Übungs-Repository, das Repository für das [Scrum-Projekt](../LBV/README.md) legen Sie danach separat an. Die Teile 13 bis 15 sind freiwillig. Aufgabe 9 lässt sich ohne lokales Git im Webeditor von GitHub lösen.
 
 ## Lernziele
 
