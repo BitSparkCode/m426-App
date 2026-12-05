@@ -21,7 +21,7 @@ Fünf Sessions und die Leistungsbeurteilung (LBV), jede mit einem Arbeitsblatt. 
 | 2 | Präsentation nach Sprint 1 und nach Sprint 2 | 20% |
 | 3 | Lerndokumentation, Einzelarbeit | 25% |
 
-Details unter [LBV](LBV/README.md).
+Alle Kriterien mit Punkten: [Bewertungskriterien](LBV/Bewertungskriterien.md)
 
 ## Voraussetzungen
 

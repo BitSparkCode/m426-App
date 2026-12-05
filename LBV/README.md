@@ -12,7 +12,7 @@ Leistungsbeurteilung LBV426-1. Projektstart in [Session 04](../Session%2004/READ
 | 2 | Präsentation nach Sprint 1 und nach Sprint 2 | 20% | 18 |
 | 3 | Lerndokumentation, Einzelarbeit | 25% | 20 |
 
-Note pro Element = (Punkte + 5) / Maximum + 1. Details: [Bewertungskriterien (PDF)](LBV%20Bewertungskriterien.pdf)
+Note pro Element = (Punkte + 5) / Maximum + 1. Alle Kriterien mit Punkten: [Bewertungskriterien](Bewertungskriterien.md)
 
 ## Ablauf
 
@@ -53,7 +53,7 @@ Sie können:
 ## Material
 
 - [Arbeitsblatt zum Ausfüllen (Word)](LBV%20Arbeitsblatt.docx)
-- [Bewertungskriterien (PDF)](LBV%20Bewertungskriterien.pdf)
+- [Bewertungskriterien](Bewertungskriterien.md), [Original (PDF)](LBV%20Bewertungskriterien.pdf)
 
 ## Abgabe
 
