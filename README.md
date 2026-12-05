@@ -13,6 +13,16 @@ Fünf Sessions und die Leistungsbeurteilung (LBV), jede mit einem Arbeitsblatt. 
 | [Session 05](Session%2005/README.md) | Versionsverwaltung mit Git und GitHub | [Word](Session%2005/Session%2005%20Arbeitsblatt.docx) |
 | [LBV](LBV/README.md) | Scrum-Projekt im Team, Leistungsbeurteilung | [Word](LBV/LBV%20Arbeitsblatt.docx) |
 
+## Leistungsbeurteilung
+
+| Element | Form | Gewicht |
+|---|---|---|
+| 1 | Projektarbeit im Team (3 bis 5 Personen, zwei Sprints) | 55% |
+| 2 | Präsentation nach Sprint 1 und nach Sprint 2 | 20% |
+| 3 | Lerndokumentation, Einzelarbeit | 25% |
+
+Details unter [LBV](LBV/README.md).
+
 ## Voraussetzungen
 
 - GitHub-Konto ab Session 04
