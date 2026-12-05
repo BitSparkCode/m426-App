@@ -23,8 +23,6 @@ Das Team führt zwei Sprints durch. Dauer und Termine plant das Team selbst und 
 3. Sprint 2 gleich, mit den Massnahmen aus der ersten Retrospective
 4. Release taggen, auf GitHub veröffentlichen, Arbeitsblatt abgeben
 
-Sprint 2 ist Pflicht, auch wenn das Arbeitsblatt ihn als optional bezeichnet.
-
 ## Lernziele
 
 Sie können:
