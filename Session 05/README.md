@@ -13,7 +13,7 @@
 - Teile 9 und 10: Best Practices und Teamarbeit (Aufgaben 8 und 9)
 - Teil 11: Troubleshooting (Aufgabe 10)
 
-Teil 12 ist freiwillig. Lösen Sie das Arbeitsblatt in einem Übungs-Repository. Aufgabe 9 lösen Sie zu zweit mit einer Person aus Ihrem Projektteam. Laden Sie sie dafür unter Settings, Collaborators in Ihr Übungs-Repository ein.
+Lösen Sie das Arbeitsblatt in einem Übungs-Repository. Aufgabe 9 lösen Sie zu zweit mit einer Person aus Ihrem Projektteam. Laden Sie sie dafür unter Settings, Collaborators in Ihr Übungs-Repository ein.
 
 ## Lernziele
 
